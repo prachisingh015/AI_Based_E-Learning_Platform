@@ -1,0 +1,76 @@
+.register-container {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #4A90E2, #6A11CB, #FF6A00, #FFB800);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+.register-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.register-card h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #1E1E2F;
+}
+
+.register-card form input {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.register-card .btn {
+  display: inline-block;
+  width: auto;           /* adapt width to text */
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  background: #4A90E2;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.register-card .btn:hover {
+  transform: scale(1.05);
+}
+
+.login-link {
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.login-link span {
+  color: #1E1E2F;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-link span:hover {
+  text-decoration: underline;
+}
+
+/* gradient animation reused */
+@keyframes gradientBG {
+  0% { background-position:0% 50%; }
+  50% { background-position:100% 50%; }
+  100% { background-position:0% 50%; }
+}

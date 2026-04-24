@@ -1,0 +1,60 @@
+.result-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #4A90E2, #9013FE);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.result-title {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.result-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px 50px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 350px;
+  transition: transform 0.5s;
+}
+
+.result-card:hover {
+  transform: translateY(-5px);
+}
+
+.score {
+  font-size: 2rem;
+  margin: 15px 0;
+}
+
+.message {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+}
+
+.home-btn {
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  color: #4A90E2;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.home-btn:hover {
+  transform: scale(1.05);
+  background: #4A90E2;
+  color: #fff;
+}

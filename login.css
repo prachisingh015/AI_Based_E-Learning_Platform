@@ -1,0 +1,111 @@
+/* ===== LOGIN PAGE ===== */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4A90E2, #9013FE, #FF6A00);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-card {
+  background: #fff;
+  padding: 50px 40px;
+  border-radius: 25px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.login-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #1E1E2F;
+}
+
+.login-subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 15px 20px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #4A90E2;
+  box-shadow: 0 0 10px rgba(74,144,226,0.5);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  background: #4A90E2;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.4s;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  background: #6A11CB;
+}
+
+.signup-text {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.signup-text span {
+  color: #4A90E2;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-text span:hover {
+  text-decoration: underline;
+}
+
+.error-msg {
+  color: red;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes gradientBG {
+  0% { background-position:0% 50%; }
+  50% { background-position:100% 50%; }
+  100% { background-position:0% 50%; }
+}
+/* ===== BUTTON FIX FOR LOGIN WIDTH ===== */
+.btn {
+  display: inline-block;   /* width adapts to text */
+  width: auto;             /* important: prevents stretching */
+  padding: 18px 40px;      /* same as Home buttons */
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.4s;
+  text-align: center;
+}
